@@ -1,2 +1,4 @@
-# Imdaad_Database_Project
-Database Systems Semester Project 
+# Imdaad: Database Systems Semester Project
+
+Group Members: Ayesha Iqbal and Urba Rashid
+DBMS: PostgreSQL
