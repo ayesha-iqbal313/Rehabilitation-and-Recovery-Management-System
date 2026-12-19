@@ -8,11 +8,16 @@
 **Repository:** https://github.com/ayesha-iqbal313/Rehabilitation-and-Recovery-Management-System
 
 **Notes for reading this document**
-- This phase converts the Phase 4 ERD (15 entities, relationships R1 to R13) into a relational schema and shows that the schema is normalized. Entity names, attribute names, data types and constraints are those of the submitted Phase 3 and the Phase 4 ERD, with the one difference described in section 8 (`counsellor.db_username` is NOT NULL, as FR-27 requires). Phases 1 to 4 are not changed by this document. The Phase 6 DDL implements exactly the schema of section 3.
-- Names follow the Phase 3 convention: lowercase with underscores. Every generated key is a SERIAL column named `tablename_id`. Link tables, the weak entity and the one-to-one table `discharge` use keys made of existing columns.
-- **Notation.** `PK` is primary key, `FK` is foreign key, `UQ` is unique, and `?` after a column name means the column is nullable. A composite key is written `PK (a, b)`. `X → Y` means "X functionally determines Y": for one value of X there is exactly one value of Y.
-- **Rule numbers.** `BR-xx` in this document is a database rule of the Phase 3 document (BR-01 to BR-17). The business rules of the requirements document are written as "SRS BR-xx". Section 7.2 maps one list to the other. `FR-xx` and `NFR-xx` are always requirements-document items.
-- **Words.** The requirements document says a program is "marked as completed". In the database this is the program status `Discharged`. `Completed` is only one of the four discharge outcomes.
+
+-This phase converts the Phase 4 ERD (15 entities, relationships R1 to R13) into a relational schema and shows that the schema is normalized. Entity names, attribute names, data types and constraints come from the Phase 3 document and the Phase 4 ERD.
+
+-Names follow the Phase 3 convention: lowercase with underscores. Every generated key is a SERIAL column named `tablename_id` . Link tables, the weak entity and the one-to-one table discharge use keys made from existing columns.
+
+-Notation: `PK` is primary key, `FK` is foreign key, `UQ` is unique, and `?` after a column name means the column can be null. A composite key is written `PK (a, b)`. `X → Y` means `X` functionally determines `Y`, so one value of X gives exactly one value of `Y`.
+
+-Rule numbers: `BR-xx` means a database rule from the Phase 3 document (BR-01 to BR-17). Business rules from the requirements document are written as "SRS BR-xx". Section 7.2 maps one list to the other. `FR-xx` and `NFR-xx` always refer to the requirements document.
+
+-Terminology: The requirements document says a program is "marked as completed". In the database this is the program status `Discharged`. `Completed` is only one of the four discharge outcomes.
 
 ---
 
